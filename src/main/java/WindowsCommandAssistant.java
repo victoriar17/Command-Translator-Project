@@ -245,25 +245,6 @@ public class WindowsCommandAssistant {
             return false;
         }
 
-        // Basic rejection of command chaining
-        // and shell execution patterns.
-
-        String lower = command.toLowerCase();
-
-        if (lower.contains("&&")
-                || lower.contains("||")
-                || lower.contains("|")
-                || lower.contains("invoke-expression")
-                || lower.contains("iex ")
-                || lower.contains("start-process")) {
-
-            System.out.println(
-                    "Potentially unsafe command pattern."
-            );
-
-            return false;
-        }
-
         // Validate risk label
 
         List<String> validRisks =
