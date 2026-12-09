@@ -60,11 +60,25 @@ A Java-based command assistant that uses a locally hosted AI model through Ollam
 
 6. Run the Java application.
 
-## Example
-<img width="420" height="322" alt="image" src="https://github.com/user-attachments/assets/b928db50-6eaf-46da-adc6-8cf9eae2a4c2" />
+## Examples
+
+Image Description:
 
 Blue rectangle outlines the inputted natural text request. 
 
 Red rectangle outlines the successfully generated command. 
 
-Green rectangle outlines the request to run the command and, the successful execution of the command.
+Green rectangle outlines the request to run the command and its successful execution.
+<br><br>
+
+Example 1: Test Connection
+
+<img width="420" height="322" alt="image" src="https://github.com/user-attachments/assets/b928db50-6eaf-46da-adc6-8cf9eae2a4c2" />
+ 
+<br><br>
+Example 2: Create a File
+
+<img width="485" height="491" alt="image" src="https://github.com/user-attachments/assets/8ca8fc95-2889-4e4e-b3e2-8cd774682d1d" />
+
+
+
